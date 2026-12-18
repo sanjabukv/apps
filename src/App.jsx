@@ -1,4 +1,4 @@
-
+import React from 'react';
 const apps = [
   { name: "PDF Toolkit", description: "Manage, convert and organize PDF files.", category: "Productivity", price: "€20" },
   { name: "Image Studio", description: "Resize, compress and edit images.", category: "Design", price: "€20" },
